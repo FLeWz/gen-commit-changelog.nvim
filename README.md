@@ -1,3 +1,7 @@
+# DEPRECATED
+
+Project moved to [Personal git instance](https://git.pecnik.dev/FLeWz/gen-commit-changelog.nvim.git).
+
 # Generate git changelog
 
 Requires python and git.
